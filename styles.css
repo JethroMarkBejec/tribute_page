@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
+
+:root {
+  --bg-dark: #0f1117;
+  --panel-dark: #1a1c23;
+  --accent-green: #00ff99;
+  --text-light: #e0e0e0;
+  --text-muted: #888;
+  --border-glow: rgba(0, 255, 153, 0.3);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Share Tech Mono', monospace;
+  background-color: var(--bg-dark);
+  color: var(--text-light);
+  padding: 2rem;
+}
+
+#main {
+  max-width: 900px;
+  margin: 0 auto;
+  background-color: var(--panel-dark);
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 0 20px var(--border-glow);
+  border: 1px solid var(--accent-green);
+}
+
+#title {
+  text-align: center;
+  font-size: 2rem;
+  color: var(--accent-green);
+  margin-bottom: 1.5rem;
+  text-shadow: 0 0 5px var(--accent-green);
+}
+
+#img-div {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+#image {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  border: 2px solid var(--accent-green);
+  border-radius: 8px;
+  box-shadow: 0 0 10px var(--border-glow);
+}
+
+#img-caption {
+  margin-top: 0.5rem;
+  font-style: italic;
+  color: var(--text-muted);
+}
+
+#tribute-info {
+  margin-bottom: 2rem;
+  font-size: 1rem;
+  line-height: 1.8;
+  color: var(--text-light);
+  background-color: #12141b;
+  padding: 1rem;
+  border-left: 4px solid var(--accent-green);
+}
+
+#tribute-link {
+  display: block;
+  text-align: center;
+  font-weight: bold;
+  color: var(--accent-green);
+  text-decoration: none;
+  margin-top: 1rem;
+  padding: 0.5rem;
+  border: 1px solid var(--accent-green);
+  border-radius: 6px;
+  transition: background-color 0.3s ease;
+}
+
+#tribute-link:hover {
+  background-color: var(--accent-green);
+  color: var(--bg-dark);
+}
